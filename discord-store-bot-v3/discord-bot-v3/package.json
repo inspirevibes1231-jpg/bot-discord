@@ -1,0 +1,24 @@
+{
+  "name": "discord-store-bot-v3",
+  "version": "3.0.0",
+  "description": "בוט דיסקורד מלא לחנות שירותים",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "deploy": "node src/handlers/deployCommands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "better-sqlite3": "^9.4.3",
+    "uuid": "^9.0.0",
+    "exceljs": "^4.4.0",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
